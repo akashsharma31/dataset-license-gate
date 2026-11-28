@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dataset-license-gate"
+version = "0.1.0"
+description = "Sort dataset sources into allowed, blocked and needs-review by licence before they reach a training set."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Akash Sharma" }]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+dataset-license-gate = "license_gate.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

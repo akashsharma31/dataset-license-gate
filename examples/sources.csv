@@ -1,0 +1,9 @@
+name,url,license
+city-air-quality-2023,https://example.org/air,CC BY 4.0
+rainfall-daily,https://example.org/rain,Creative Commons Attribution 4.0 International
+energy-prices,https://example.org/energy,cc-by-sa-4.0
+crop-yields,https://example.org/crops,"Apache License, Version 2.0"
+census-extract,https://example.org/census,CC BY-NC 4.0
+shipping-volumes,https://example.org/ship,
+traffic-counts,https://example.org/traffic,public domain (CC0)
+bird-survey,https://example.org/birds,Open Data Commons Attribution

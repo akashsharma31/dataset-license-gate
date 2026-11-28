@@ -1,0 +1,5 @@
+{
+  "allow": ["CC0-1.0", "MIT", "Apache-2.0"],
+  "block": ["proprietary", "GPL-3.0"],
+  "block_prefixes": ["CC-BY-SA", "CC-BY-NC", "CC-BY-ND"]
+}
